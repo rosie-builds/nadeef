@@ -193,3 +193,6 @@
 .pay .lg{font-size:9px;font-weight:900;background:var(--mint);color:var(--grn2);padding:3px 6px;border-radius:5px}
 .tot3{display:flex;align-items:center;justify-content:space-between;padding:9px 18px 0;font-size:11.5px;font-weight:800}
 .tot3 b{font-size:17px;font-weight:900}
+
+/* n1: leave a real gap above the tab bar so the service banner is not clipped */
+.n1 .pstrip{height:72px;margin-top:8px}
