@@ -139,7 +139,8 @@
 .pk .it svg{width:13px;height:13px;stroke:var(--grn);stroke-width:2.6;flex:0 0 13px}
 .pk .ft{display:flex;align-items:center;justify-content:space-between;margin-top:8px;border-top:1px dashed var(--line);padding-top:9px}
 .pk .ft .p b{font-size:18px;font-weight:900}
-.pk .ft .p s{font-size:11px;opacity:.42;font-weight:700;margin-inline-start:5px}
+.pk .ft .p s{font-size:10.5px;opacity:.42;font-weight:700;margin-inline-start:9px;white-space:nowrap}
+.pk .ft .p{white-space:nowrap;display:flex;align-items:baseline;gap:3px}
 .pk .ft .btn{height:34px;padding:0 14px;border-radius:10px;background:var(--ink);color:#fff;font-size:11.5px;font-weight:900;display:flex;align-items:center;gap:5px}
 .pk .ft .btn svg{width:13px;height:13px;stroke:#fff;stroke-width:2.6}
 .pk.sm{display:flex;gap:10px;padding:10px}
